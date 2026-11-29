@@ -253,4 +253,4 @@ flowchart TD
 - [x] 本报告 `practice5/practice-05.md`
 - [x] `handoff.txt` 两行交接单（内容见 1.1）
 - [x] A 阶段会话文件与 B 阶段两份会话文件（保留在本机，事件数引用自其中）
-- [ ] 课程作业仓库 Issue（标题 `实践课5：Pi Agent工具调用与会话恢复 yuquan`，正文附本报告链接与小组仓库链接）
+- [x] 课程作业仓库 Issue：<https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/473>（标题 `实践课5：Pi Agent工具调用与会话恢复 yuquan`，正文附本报告链接与小组仓库链接）
